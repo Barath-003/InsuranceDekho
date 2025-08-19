@@ -1,0 +1,27 @@
+2025-07-29 13:38:56,671 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-29 13:38:57,033 INFO  utils.LoggerHandler - Failed to click on Delhi Advisor
+2025-07-29 13:39:01,639 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-29 13:39:05,242 INFO  utils.LoggerHandler - Clicked on Mumbai Advisor.
+2025-07-29 13:39:10,349 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-29 13:39:13,487 INFO  utils.LoggerHandler - Clicked on Mumbai Advisor.
+2025-07-29 13:39:13,731 INFO  utils.LoggerHandler - Clicked on Health Insurance expertise.
+2025-07-29 13:39:19,144 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-29 13:39:22,250 INFO  utils.LoggerHandler - Clicked on Mumbai Advisor.
+2025-07-29 13:39:22,553 INFO  utils.LoggerHandler - Clicked on Health Insurance expertise.
+2025-07-29 13:39:22,750 INFO  utils.LoggerHandler - Clicked on Insurance Company.
+2025-07-29 13:39:28,045 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-29 13:39:31,145 INFO  utils.LoggerHandler - Clicked on Mumbai Advisor.
+2025-07-29 13:39:31,416 INFO  utils.LoggerHandler - Clicked on Health Insurance expertise.
+2025-07-29 13:39:31,625 INFO  utils.LoggerHandler - Clicked on Insurance Company.
+2025-07-29 13:39:31,792 INFO  utils.LoggerHandler - Clicked on Ratings.
+2025-07-29 13:39:36,849 INFO  utils.LoggerHandler - Failed to hover over Insurance Advisor navigation
+2025-07-29 13:39:47,334 INFO  utils.LoggerHandler - Failed to click on Mumbai Advisor
+2025-07-29 13:40:02,418 INFO  utils.LoggerHandler - Failed to click on Health Insurance expertise
+2025-07-29 13:40:22,506 INFO  utils.LoggerHandler - Failed to click on Insurance Company
+2025-07-29 13:40:22,511 INFO  utils.LoggerHandler - Failed to click on Ratings
+2025-07-29 13:40:28,753 INFO  utils.LoggerHandler - Failed to hover over Insurance Advisor navigation
+2025-07-29 13:40:28,827 INFO  utils.LoggerHandler - Failed to click on Mumbai Advisor
+2025-07-29 13:40:28,835 INFO  utils.LoggerHandler - Failed to click on Health Insurance expertise
+2025-07-29 13:40:28,840 INFO  utils.LoggerHandler - Failed to click on Insurance Company
+2025-07-29 13:40:28,843 INFO  utils.LoggerHandler - Failed to click on Ratings
+2025-07-29 13:40:28,852 INFO  utils.LoggerHandler - Failed to click on Experience

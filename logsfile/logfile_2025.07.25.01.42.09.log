@@ -1,0 +1,63 @@
+2025-07-25 01:42:09,370 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-25 01:42:13,680 INFO  utils.LoggerHandler - Clicked on Delhi Advisor.
+2025-07-25 01:42:19,610 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-25 01:42:22,558 INFO  utils.LoggerHandler - Clicked on Delhi Advisor.
+2025-07-25 01:42:22,735 INFO  utils.LoggerHandler - Clicked on Book button.
+2025-07-25 01:42:22,882 INFO  utils.LoggerHandler - Selected Male gender.
+2025-07-25 01:42:23,510 INFO  utils.LoggerHandler - Entered Name.
+2025-07-25 01:42:23,740 INFO  utils.LoggerHandler - Entered Mobile Number.
+2025-07-25 01:42:23,827 INFO  utils.LoggerHandler - Clicked on Checkbox.
+2025-07-25 01:42:24,402 INFO  utils.LoggerHandler - Clicked on Submit button.
+2025-07-25 01:42:24,402 INFO  utils.LoggerHandler - Failed to click on Submit button
+2025-07-25 01:42:27,606 INFO  utils.LoggerHandler - Closed the popup.
+2025-07-25 01:42:27,607 INFO  utils.LoggerHandler - Failed to close the popup
+2025-07-25 01:42:33,048 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-25 01:42:36,417 INFO  utils.LoggerHandler - Clicked on Delhi Advisor.
+2025-07-25 01:42:36,691 INFO  utils.LoggerHandler - Clicked on Email footer.
+2025-07-25 01:42:42,397 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-25 01:42:45,569 INFO  utils.LoggerHandler - Clicked on Delhi Advisor.
+2025-07-25 01:42:45,754 INFO  utils.LoggerHandler - Clicked on Phone footer.
+2025-07-25 01:42:51,114 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-25 01:42:54,253 INFO  utils.LoggerHandler - Clicked on Delhi Advisor.
+2025-07-25 01:42:54,544 INFO  utils.LoggerHandler - Clicked on Instagram footer.
+2025-07-25 01:43:00,107 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-25 01:43:03,033 INFO  utils.LoggerHandler - Clicked on Delhi Advisor.
+2025-07-25 01:43:03,209 INFO  utils.LoggerHandler - Successfully clicked on Advisor Name.
+2025-07-25 01:43:08,767 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-25 01:43:11,758 INFO  utils.LoggerHandler - Clicked on Delhi Advisor.
+2025-07-25 01:43:12,547 INFO  utils.LoggerHandler - Successfully clicked on License.
+2025-07-25 01:43:14,560 ERROR utils.LoggerHandler - Failed to click on License. Exception: Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because "ts" is null
+2025-07-25 01:43:20,904 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-25 01:43:23,952 INFO  utils.LoggerHandler - Clicked on Mumbai Advisor.
+2025-07-25 01:43:29,209 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-25 01:43:32,308 INFO  utils.LoggerHandler - Clicked on Mumbai Advisor.
+2025-07-25 01:43:32,632 INFO  utils.LoggerHandler - Clicked on Health Insurance expertise.
+2025-07-25 01:43:39,169 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-25 01:43:42,201 INFO  utils.LoggerHandler - Clicked on Mumbai Advisor.
+2025-07-25 01:43:42,472 INFO  utils.LoggerHandler - Clicked on Health Insurance expertise.
+2025-07-25 01:43:42,738 INFO  utils.LoggerHandler - Clicked on Insurance Company.
+2025-07-25 01:43:48,198 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-25 01:43:50,601 INFO  utils.LoggerHandler - Clicked on Mumbai Advisor.
+2025-07-25 01:43:50,902 INFO  utils.LoggerHandler - Clicked on Health Insurance expertise.
+2025-07-25 01:43:51,047 INFO  utils.LoggerHandler - Clicked on Insurance Company.
+2025-07-25 01:43:51,199 INFO  utils.LoggerHandler - Clicked on Ratings.
+2025-07-25 01:43:56,560 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-25 01:43:59,646 INFO  utils.LoggerHandler - Clicked on Mumbai Advisor.
+2025-07-25 01:43:59,965 INFO  utils.LoggerHandler - Clicked on Health Insurance expertise.
+2025-07-25 01:44:00,132 INFO  utils.LoggerHandler - Clicked on Insurance Company.
+2025-07-25 01:44:00,236 INFO  utils.LoggerHandler - Clicked on Ratings.
+2025-07-25 01:44:05,551 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-25 01:44:08,591 INFO  utils.LoggerHandler - Clicked on Mumbai Advisor.
+2025-07-25 01:44:08,904 INFO  utils.LoggerHandler - Clicked on Health Insurance expertise.
+2025-07-25 01:44:09,110 INFO  utils.LoggerHandler - Clicked on Insurance Company.
+2025-07-25 01:44:09,217 INFO  utils.LoggerHandler - Clicked on Ratings.
+2025-07-25 01:44:09,314 INFO  utils.LoggerHandler - Clicked on Experience.
+2025-07-25 01:44:14,026 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-25 01:44:17,063 INFO  utils.LoggerHandler - Clicked on Delhi Advisor.
+2025-07-25 01:44:17,342 INFO  utils.LoggerHandler - Clicked on Health Insurance expertise.
+2025-07-25 01:44:17,538 INFO  utils.LoggerHandler - Clicked on Insurance Company.
+2025-07-25 01:44:17,664 INFO  utils.LoggerHandler - Clicked on Ratings.
+2025-07-25 01:44:17,827 INFO  utils.LoggerHandler - Clicked on Experience.
+2025-07-25 01:44:23,028 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-25 01:44:26,134 INFO  utils.LoggerHandler - Clicked on Delhi Advisor.
+2025-07-25 01:44:26,311 INFO  utils.LoggerHandler - Clicked on Book button.

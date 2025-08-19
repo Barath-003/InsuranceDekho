@@ -1,0 +1,6 @@
+2025-07-29 13:40:55,626 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-29 13:40:58,816 INFO  utils.LoggerHandler - Clicked on Delhi Advisor.
+2025-07-29 13:41:05,432 INFO  utils.LoggerHandler - Hovered over Insurance Advisor navigation.
+2025-07-29 13:41:07,774 INFO  utils.LoggerHandler - Clicked on Mumbai Advisor.
+2025-07-29 13:41:14,214 INFO  utils.LoggerHandler - Failed to hover over Insurance Advisor navigation
+2025-07-29 13:41:24,555 INFO  utils.LoggerHandler - Failed to click on Mumbai Advisor
